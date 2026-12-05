@@ -73,6 +73,17 @@ The initial five-year analysis indicates:
 - Net Debt / EBITDA reached 5.24x in 2022 and stood at 3.10x in 2024.
 - Operating cash flow was negative in 2024 despite the highest EBITDA in the analyzed period, largely due to substantial cash outflows related to working capital.
 
+## Financial Data Visualization
+
+### 1. EBITDA and EBITDA Margin
+![EBITDA and EBITDA Margin](charts/ebitda_margin.png)
+
+### 2. Net Debt and Net Debt / EBITDA
+![Net Debt and Net Debt / EBITDA](charts/net_debt.png)
+
+### 3. Operating Cash Flow and CapEx
+![CFO and CapEx](charts/cfo_capex.png)
+
 ## Project Status
 
 **Initial analytical version.**
